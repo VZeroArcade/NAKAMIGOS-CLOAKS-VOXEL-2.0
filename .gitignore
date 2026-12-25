@@ -1,0 +1,20 @@
+# Local-only assets and data
+private/
+private-*/
+assets-private/
+source-assets/
+metadata/
+exports/
+renders/
+backups/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.zip
+*.tar
+*.tar.gz
+*.bundle
+node_modules/
+.DS_Store
